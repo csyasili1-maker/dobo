@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BTS Coverage">
+  <rect width="128" height="128" rx="24" fill="#312e81"/>
+  <path d="M27 46h74v49a9 9 0 0 1-9 9H36a9 9 0 0 1-9-9V46Z" fill="#eef2ff"/>
+  <path d="M27 46h74l-8-22H35l-8 22Z" fill="#818cf8"/>
+  <path d="M41 24 52 46M64 24 75 46M87 24 98 46" stroke="#312e81" stroke-width="6"/>
+  <path d="M58 62v25l22-13-22-12Z" fill="#312e81"/>
+</svg>

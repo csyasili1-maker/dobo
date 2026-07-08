@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sports Photography">
+  <rect width="128" height="128" rx="24" fill="#111827"/>
+  <path d="M38 42h14l7-10h16l7 10h10c8 0 14 6 14 14v30c0 8-6 14-14 14H36c-8 0-14-6-14-14V56c0-8 6-14 16-14Z" fill="#f8fafc"/>
+  <circle cx="64" cy="71" r="20" fill="#0f172a"/>
+  <circle cx="64" cy="71" r="11" fill="#22c55e"/>
+  <circle cx="92" cy="56" r="5" fill="#22c55e"/>
+</svg>
